@@ -1,0 +1,24 @@
+2026-03-11 00:55:12,988 [INFO] indiaquant-mcp: ============================================================
+2026-03-11 00:55:12,988 [INFO] indiaquant-mcp: IndiaQuant MCP Server starting
+2026-03-11 00:55:12,988 [INFO] indiaquant-mcp: Python: C:\Users\MYSEL\anaconda3\envs\AiMCP\python.exe
+2026-03-11 00:55:14,266 [INFO] indiaquant-mcp: FastMCP loaded OK
+2026-03-11 00:55:15,438 [INFO] indiaquant-mcp: All modules loaded OK
+2026-03-11 00:55:15,454 [INFO] modules.portfolio: Portfolio DB ready at C:\Users\MYSEL\Downloads\indiaquant-mcp\indiaquant-mcp\data\portfolio.db
+2026-03-11 00:55:15,454 [INFO] indiaquant-mcp: Portfolio DB ready
+2026-03-11 00:55:15,471 [INFO] indiaquant-mcp: Starting FastMCP stdio loop
+2026-03-11 00:55:15,506 [INFO] mcp.server.lowlevel.server: Processing request of type ListToolsRequest
+2026-03-11 00:55:15,508 [INFO] mcp.server.lowlevel.server: Processing request of type ListPromptsRequest
+2026-03-11 00:55:15,510 [INFO] mcp.server.lowlevel.server: Processing request of type ListResourcesRequest
+2026-03-11 01:02:20,112 [INFO] mcp.server.lowlevel.server: Processing request of type CallToolRequest
+2026-03-11 01:02:20,113 [INFO] indiaquant-mcp: [T1] get_live_price(NIFTY)
+2026-03-11 01:03:20,421 [INFO] mcp.server.lowlevel.server: Processing request of type CallToolRequest
+2026-03-11 01:03:20,425 [INFO] indiaquant-mcp: [T2] get_options_chain(NIFTY, expiry=nearest)
+2026-03-11 01:03:20,641 [WARNING] modules.market_data: Attempt 1/2 failed: No options data available for ^NSEI via any method. Retry 3s
+2026-03-11 01:03:23,846 [WARNING] modules.market_data: Attempt 2/2 failed: No options data available for ^NSEI via any method. Retry 6s
+2026-03-11 01:03:29,847 [WARNING] modules.options: Options chain unavailable for NIFTY: No options data available for ^NSEI via any method
+2026-03-11 01:03:53,259 [INFO] mcp.server.lowlevel.server: Processing request of type CallToolRequest
+2026-03-11 01:03:53,260 [INFO] indiaquant-mcp: [T6] place_virtual_trade(BUY 5 TCS)
+2026-03-11 01:04:11,666 [INFO] mcp.server.lowlevel.server: Processing request of type CallToolRequest
+2026-03-11 01:04:11,666 [INFO] indiaquant-mcp: [T5] get_portfolio_pnl()
+2026-03-11 01:04:15,010 [INFO] mcp.server.lowlevel.server: Processing request of type CallToolRequest
+2026-03-11 01:04:15,011 [INFO] indiaquant-mcp: [T5] get_portfolio_pnl()

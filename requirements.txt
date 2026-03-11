@@ -1,0 +1,22 @@
+# IndiaQuant MCP Requirements
+# Install order matters — use conda first, then pip
+
+# Step 1 (conda):
+#   conda install numpy pandas scipy requests python-dateutil pytz -y
+#   conda install -c conda-forge yfinance -y
+
+# Step 2 (pip):
+#   pip install mcp
+
+numpy>=1.24
+pandas>=1.5
+scipy>=1.9
+requests>=2.28
+python-dateutil>=2.8
+pytz>=2022.5
+yfinance>=1.2.0
+mcp
+
+# Optional (for richer news sentiment):
+# Set NEWSAPI_KEY env var after getting free key from newsapi.org
+# Set ALPHAVANTAGE_KEY env var after getting free key from alphavantage.co
